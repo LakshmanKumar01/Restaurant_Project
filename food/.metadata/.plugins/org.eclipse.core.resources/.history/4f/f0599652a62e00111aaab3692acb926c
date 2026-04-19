@@ -1,0 +1,5 @@
+package com.food.repo;
+
+public interface UserRepository {
+
+}
